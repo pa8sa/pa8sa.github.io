@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Parsa Mostafavi is a backend developer and computer engineering student exploring applied machine learning.">
+  <meta name="theme-color" content="#080808">
+  <title>Parsa Mostafavi — Backend Developer</title>
+  <link rel="icon" href="assets/parsa-mostafavi.webp" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="masthead">
+    <header class="site-header wrap">
+      <a class="wordmark" href="#top" aria-label="Parsa Mostafavi, home"><span>PM</span> Parsa Mostafavi</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#teaching">Teaching</a>
+        <a href="#about">About</a>
+      </nav>
+      <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="name">
+        <div class="hero-copy">
+          <p class="eyebrow hero-location">Mashhad, Iran</p>
+          <h1 id="name">Parsa<br><em>Mostafavi.</em></h1>
+          <p class="hero-role">Backend developer</p>
+          <p class="hero-description">I build APIs and backend services with Node.js. My computer engineering projects explore how machine learning can make sense of images and data.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="https://github.com/pa8sa">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="portrait-frame">
+          <img src="assets/parsa-mostafavi.webp" width="350" height="351" alt="Portrait of Parsa Mostafavi">
+        </div>
+      </section>
+
+      <section class="projects paper" id="projects" aria-labelledby="projects-title">
+        <div class="wrap section-inner">
+          <h2 id="projects-title">Projects<span>.</span></h2>
+          <div class="project-tabs" role="tablist" aria-label="Project categories" hidden>
+            <button type="button" class="project-tab backend" id="backend-tab" role="tab" aria-controls="backend" aria-selected="true" tabindex="0">Backend</button>
+            <button type="button" class="project-tab vision" id="vision-tab" role="tab" aria-controls="vision" aria-selected="false" tabindex="-1">Computer Vision</button>
+            <button type="button" class="project-tab mining" id="mining-tab" role="tab" aria-controls="mining" aria-selected="false" tabindex="-1">Data Mining</button>
+            <button type="button" class="project-tab software" id="software-tab" role="tab" aria-controls="software" aria-selected="false" tabindex="-1">Software</button>
+          </div>
+          <section class="project-group" id="backend" aria-labelledby="backend-title">
+            <h3 class="project-category-title" id="backend-title">Backend</h3>
+            <div class="project-grid">
+              <article class="project">
+                <div class="project-art art-api" aria-hidden="true"><span>POST</span><code>/products</code></div>
+                <div class="project-copy">
+                  <h4>Dynamic Product API</h4>
+                  <p>A NestJS API for products with configurable attributes, PostgreSQL migrations, Swagger documentation, and end-to-end tests.</p>
+                  <ul class="tags" aria-label="Technologies and methods"><li>NestJS</li><li>PostgreSQL</li><li>Swagger</li></ul>
+                  <a class="project-link" href="https://github.com/pa8sa/dynamic-product" aria-label="View Dynamic Product API on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="project">
+                <div class="project-art art-chess" aria-hidden="true"><span class="chess-piece">♞</span></div>
+                <div class="project-copy">
+                  <h4>Chess Backend</h4>
+                  <p>A NestJS backend with modules for games, users, authentication, and chat.</p>
+                  <ul class="tags" aria-label="Technologies and methods"><li>NestJS</li><li>TypeScript</li></ul>
+                  <a class="project-link" href="https://github.com/pa8sa/chess-backend" aria-label="View Chess Backend on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="project">
+                <div class="project-art art-api art-movies" aria-hidden="true"><span>GET</span><code>/movies</code></div>
+                <div class="project-copy">
+                  <h4>Movies API</h4>
+                  <p>A JavaScript API with separate movie routes, controllers, models, and database code.</p>
+                  <ul class="tags" aria-label="Technologies and methods"><li>JavaScript</li><li>REST API</li></ul>
+                  <a class="project-link" href="https://github.com/pa8sa/MoviesAPI" aria-label="View Movies API on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section class="project-group" id="vision" aria-labelledby="vision-title">
+            <h3 class="project-category-title" id="vision-title">Computer Vision</h3>
+            <div class="project-grid">
+              <article class="project">
+                <div class="project-art art-cnn" aria-hidden="true"><i class="tile tile-back"></i><i class="tile tile-mid"></i><i class="tile tile-front"></i></div>
+                <div class="project-copy">
+                  <h4>Image Classification with CNNs</h4>
+                  <p>An image classifier using transfer learning and data augmentation to help the model generalize to new images.</p>
+                  <ul class="tags" aria-label="Technologies and methods"><li>CNN</li><li>Transfer learning</li></ul>
+                  <a class="project-link" href="https://github.com/pa8sa/Computational_Intelligence_CNN" aria-label="View Image Classification with CNNs on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="project">
+                <div class="project-art art-cluster" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="project-copy">
+                  <h4>Animal Image Clustering</h4>
+                  <p>Groups animal images by visual similarity after isolating relevant regions during preprocessing.</p>
+                  <ul class="tags" aria-label="Technologies and methods"><li>Clustering</li><li>Preprocessing</li></ul>
+                  <a class="project-link" href="https://github.com/pa8sa/Computational_Intelligence_Clustering" aria-label="View Animal Image Clustering on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section class="project-group" id="mining" aria-labelledby="mining-title">
+            <h3 class="project-category-title" id="mining-title">Data Mining</h3>
+            <div class="project-grid">
+              <article class="project">
+                <div class="project-art art-bitcoin" aria-hidden="true"><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                <div class="project-copy">
+                  <h4>Bitcoin Heist Data Mining</h4>
+                  <p>Applies classification, clustering, and principal component analysis to the Bitcoin Heist dataset.</p>
+                  <ul class="tags" aria-label="Technologies and methods"><li>Classification</li><li>PCA</li></ul>
+                  <a class="project-link" href="https://github.com/pa8sa/BitcoinHeist_DataMining" aria-label="View Bitcoin Heist Data Mining on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="project">
+                <div class="project-art art-bitcoin art-wage" aria-hidden="true"><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+                <div class="project-copy">
+                  <h4>Wage Data Mining</h4>
+                  <p>Explores a wage dataset through notebooks on preprocessing, PCA, classification, and clustering.</p>
+                  <ul class="tags" aria-label="Technologies and methods"><li>Jupyter</li><li>PCA</li></ul>
+                  <a class="project-link" href="https://github.com/pa8sa/Data-mining-of-wage-dataset" aria-label="View Wage Data Mining on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+              <article class="project">
+                <div class="project-art art-pitch" aria-hidden="true"><i></i></div>
+                <div class="project-copy">
+                  <h4>FIFA Player Value Prediction</h4>
+                  <p>A notebook project for predicting player values from FIFA data.</p>
+                  <ul class="tags" aria-label="Technologies and methods"><li>Jupyter</li><li>Prediction</li></ul>
+                  <a class="project-link" href="https://github.com/pa8sa/predict_value_of_players_FIFA" aria-label="View FIFA Player Value Prediction on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section class="project-group" id="software" aria-labelledby="software-title">
+            <h3 class="project-category-title" id="software-title">Software</h3>
+            <div class="project-grid">
+              <article class="project">
+                <div class="project-art art-scheduling" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="project-copy">
+                  <h4>Real-Time Scheduling Simulator</h4>
+                  <p>Simulates how tasks share processor cores and resources across multiple subsystems.</p>
+                  <ul class="tags" aria-label="Technologies and methods"><li>Python</li><li>Scheduling</li></ul>
+                  <a class="project-link" href="https://github.com/pa8sa/RT-Scheduling" aria-label="View Real-Time Scheduling Simulator on GitHub">View on GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="experience paper" id="experience" aria-labelledby="experience-title">
+        <div class="wrap section-inner split">
+          <div>
+            <h2 id="experience-title">Experience<span>.</span></h2>
+          </div>
+          <div class="experience-list">
+            <article class="job">
+              <p class="eyebrow">Jun 2025 – Dec 2025</p>
+              <h3>Salam Sakhteman</h3>
+              <p class="job-role">Backend Developer</p>
+              <ul class="job-points">
+                <li>Developed and maintained backend services with NestJS and MongoDB.</li>
+                <li>Designed and implemented REST APIs for web applications.</li>
+              </ul>
+            </article>
+            <article class="job">
+              <p class="eyebrow">Dec 2023 – Sep 2024</p>
+              <h3>Hanan Toos</h3>
+              <p class="job-role">Backend Developer</p>
+              <ul class="job-points">
+                <li>Developed and maintained services with Node.js, Express, and PostgreSQL.</li>
+                <li>Helped set up and manage Docker containers for development and deployment.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="teaching paper" id="teaching" aria-labelledby="teaching-title">
+        <div class="wrap section-inner split">
+          <div>
+            <h2 id="teaching-title">Teaching<span>.</span></h2>
+            <p class="about-intro">Teaching Assistant · Ferdowsi University of Mashhad</p>
+          </div>
+          <ul class="teaching-list">
+            <li><h3>Data Mining</h3><p>Dr. Ali Mehrizi</p></li>
+            <li><h3>Software Engineering</h3><p>Dr. Abbas Rasoolzadegan</p></li>
+            <li><h3>Database</h3><p>Dr. Mohsen Kahani</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="about paper" id="about" aria-labelledby="about-title">
+        <div class="wrap section-inner split">
+          <div>
+            <h2 id="about-title">About me<span>.</span></h2>
+            <p class="about-intro">I study computer engineering at Ferdowsi University of Mashhad. My interests include applied machine learning, especially computer vision, and building AI features into software.</p>
+          </div>
+          <div class="about-details">
+            <article>
+              <h3>Education</h3>
+              <p>B.Sc. in Computer Engineering<br>Ferdowsi University of Mashhad</p>
+              <p>GPA 18.31</p>
+            </article>
+            <article>
+              <h3>Languages</h3>
+              <p>English and Persian</p>
+            </article>
+            <article>
+              <h3>Technical toolkit</h3>
+              <dl class="toolkit">
+                <div><dt>Backend</dt><dd>Node.js, NestJS, Express, JavaScript, TypeScript, REST APIs, GraphQL</dd></div>
+                <div><dt>Data &amp; tools</dt><dd>PostgreSQL, MongoDB, MySQL, Redis, Docker, Swagger, ELK</dd></div>
+                <div><dt>Machine learning</dt><dd>Python, NumPy, CNNs, clustering, PCA, model evaluation</dd></div>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap section-inner">
+          <div class="contact-panel">
+            <div class="contact-intro">
+              <h2 id="contact-title">Let’s get<br>in touch<span>.</span></h2>
+              <p>Get in touch about backend development roles, AI internships, or a project we could build together.</p>
+            </div>
+            <div class="contact-methods">
+              <a href="mailto:parsa.mostafavi.pm@gmail.com"><span class="contact-icon" aria-hidden="true">@</span><span><strong>Email</strong><small>parsa.mostafavi.pm@gmail.com</small></span><span aria-hidden="true">↗</span></a>
+              <a href="https://www.linkedin.com/in/parsa-mostafavi-9419b4293/"><span class="contact-icon" aria-hidden="true">in</span><span><strong>LinkedIn</strong><small>Parsa Mostafavi</small></span><span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/pa8sa"><span class="contact-icon" aria-hidden="true">&lt;/&gt;</span><span><strong>GitHub</strong><small>@pa8sa</small></span><span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <p>Parsa Mostafavi</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </div>
+</body>
+</html>
